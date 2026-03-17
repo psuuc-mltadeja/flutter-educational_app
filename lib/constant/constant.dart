@@ -1,0 +1,1 @@
+const OPEN_WEATHER_API = "1d137eb17bb0f75f5bcf11044f681519";
