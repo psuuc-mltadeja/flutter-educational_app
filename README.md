@@ -1,4 +1,4 @@
-# tadeja_FinalProject
+# GeoEdu is an innovative educational app that leverages geolocation technology to deliver immersive learning experiences. By combining lessons and historical information GeoEdu offers users a comprehensive understanding of their surrounding specifically Pangasinan.
 
 A new Flutter project.
 
